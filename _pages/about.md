@@ -1,17 +1,27 @@
 ---
 permalink: /
 title: ""
-excerpt: "About me"
+excerpt: "Tony Chernis is a macroeconomist at the Bermuda Monetary Authority. His research focuses on forecasting, monetary policy and decision-making under uncertainty."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an Assistant Director for Macroeconomics at the Bermuda Monetary Authority in the Financial Stability and Research Department. 
- 
-My research focuses on developing novel techniques for using multiple models in macro-economic forecasting and decisionmaking. My recent work shows how to make [monetary policy decisions using multiple models](https://arxiv.org/abs/2406.03321) and how to combine forecasts using [Bayesian machine learning methods](https://arxiv.org/abs/2311.12671). An sub-theme in my work is using [machine learning techniques in econometric models](https://arxiv.org/abs/2509.04928). My work has been published in the *International Economic Review*, the *International Journal of Forecasting*, the *Journal of Applied Econometrics*, and *Studies in Nonlinear Dynamics & Econometrics*, among others.
+I’m Assistant Director for Macroeconomics in the Financial Stability and Research Department at the Bermuda Monetary Authority. My work focuses on financial stability and macroeconomic surveillance.
 
-My current policy work focuses on financial stability and macroeconomic issues in Bermuda. Previously, I worked on tools related to the conduct of monetary policy, forecasting, model combination, and survey development. Notably, I developed nowcasting models for the Bank of Canada ([here](https://www.bankofcanada.ca/2022/05/staff-discussion-paper-2022-12/), [here](https://www.bankofcanada.ca/2018/08/staff-discussion-paper-2018-9/) and [here](https://www.bankofcanada.ca/2017/06/staff-discussion-paper-2017-8/)) and created a new [Business Survey](https://www.bankofcanada.ca/2022/06/staff-discussion-paper-2022-14/). 
-  
-<a href="/files/TChernis_resume_02192026.pdf" target="_blank">CV.</a>
+I spent more than a decade at the Bank of Canada, where I developed [models for nowcasting Canadian GDP](https://www.bankofcanada.ca/2022/05/staff-discussion-paper-2022-12/) and led the development of the [Business Leaders’ Pulse](https://www.bankofcanada.ca/2022/06/staff-discussion-paper-2022-14/), a monthly national survey that informs monetary policy. As an IMF technical expert, I also [advised the Central Bank of Kenya](https://www.imf.org/-/media/files/publications/tar/2024/english/tarea2024065-print-pdf.pdf) on business surveys and nowcasting.
+
+[Curriculum vitae (PDF, 2 pages)](/files/Tony-Chernis-CV.pdf)
+
+## Research
+
+How should policymakers act when economic models disagree? I study this question using Bayesian econometrics and machine learning. My recent work examines how to:
+
+- [Choose an interest rate path when models give different policy recommendations](https://arxiv.org/abs/2406.03321)
+- [Combine forecasts using Bayesian machine learning](https://doi.org/10.1111/iere.12759)
+- [Forecast US economic indicators and identify common drivers of global inflation](https://arxiv.org/abs/2509.04928)
+
+My [research](/publications/) has appeared in the *International Economic Review*, *Journal of Applied Econometrics*, *International Journal of Forecasting* and *Studies in Nonlinear Dynamics & Econometrics*, among other journals.
+
+I hold a PhD in Economics from the University of Strathclyde.

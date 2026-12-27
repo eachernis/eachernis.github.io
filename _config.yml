@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Tony Chernis"
+title                    : "Tony Chernis, PhD"
 title_separator          : "-"
 name                     : &name "Tony Chernis"
-description              : &description "personal description"
+description              : &description "Tony Chernis, macroeconomist. Research on forecasting, financial stability and monetary policy under uncertainty."
 url                      : https://eachernis.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "eachernis/eachernis.github.io"
@@ -80,8 +80,8 @@ analytics:
 
 # Site Author
 author:
-  name             : "Assistant Director - Macroeconomics"
-  bio              : "Bermuda Monetary Authority"
+  name             : "Tony Chernis, PhD"
+  bio              : "Assistant Director, Macroeconomics<br>Bermuda Monetary Authority"
   avatar           : "bio-photo-2.jpg"
   email            : "tchernis.econ@gmail.com"
   googlescholar    : "https://scholar.google.ca/citations?user=p15qbN0AAAAJ&hl=en"
@@ -89,7 +89,8 @@ author:
   linkedin         : "tony-chernis-1175b770"
   twitter          : 
   github           : 
-  location         : 
+  location         : "Hamilton, Bermuda"
+  repec            : "https://ideas.repec.org/f/pch1679.html"
   #employer         : "https://www.bankofcanada.ca/profile/tony-chernis/"
   
 

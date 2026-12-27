@@ -1,9 +1,9 @@
-# main links links
 main:
-  - title: "Working papers"
+  - title: "Working Papers"
     url: /wps/
   - title: "Publications"
     url: /publications/
-  - title: "Policy"
+  - title: "Policy & Technical Assistance"
     url: /policy/
-
+  - title: "CV"
+    url: /files/Tony-Chernis-CV.pdf
