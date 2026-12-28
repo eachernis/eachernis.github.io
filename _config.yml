@@ -7,7 +7,7 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Tony Chernis, PhD"
+title                    : "Tony Chernis"
 title_separator          : "-"
 name                     : &name "Tony Chernis"
 description              : &description "Tony Chernis, macroeconomist. Research on forecasting, financial stability and monetary policy under uncertainty."
@@ -80,7 +80,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "Tony Chernis, PhD"
+  name             : "Tony Chernis"
   bio              : "Assistant Director, Macroeconomics<br>Bermuda Monetary Authority"
   avatar           : "tony-chernis-1920.webp"
   email            : "tchernis.econ@gmail.com"
