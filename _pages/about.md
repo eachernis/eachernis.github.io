@@ -12,7 +12,7 @@ I’m Assistant Director for Macroeconomics in the Financial Stability and Resea
 
 I spent more than a decade at the Bank of Canada, where I developed [models for nowcasting Canadian GDP](https://www.bankofcanada.ca/2022/05/staff-discussion-paper-2022-12/) and led the development of the [Business Leaders’ Pulse](https://www.bankofcanada.ca/2022/06/staff-discussion-paper-2022-14/), a monthly national survey that informs monetary policy. As an IMF technical expert, I also [advised the Central Bank of Kenya](https://www.imf.org/-/media/files/publications/tar/2024/english/tarea2024065-print-pdf.pdf) on business surveys and nowcasting.
 
-[Curriculum vitae (PDF, 2 pages)](/files/Tony-Chernis-CV.pdf)
+[Curriculum vitae (PDF)](/files/Tony-Chernis-CV.pdf)
 
 ## Research
 
